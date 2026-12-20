@@ -1,0 +1,15 @@
+import "./globals.css";
+export const metadata={title:"Beulah Specialist Hospital | IVF, Obstetrics & Surgery, Port Harcourt",description:"Exceptional whole person centered care. IVF, obstetrics, surgery and family care in Rumuolumeni, Port Harcourt. Open 24 hours."};
+const wa="https://wa.me/2348120120629?text="+encodeURIComponent("Hello Beulah Specialist Hospital, I would like to book an appointment.");
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body><a className="skip" href="#main">Skip to main content</a>
+<header><div className="wrap nav"><a className="logo" href="/" aria-label="Beulah Specialist Hospital home"><span className="mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img"><rect width="48" height="48" rx="12" fill="#0B3C6C"/><path d="M17 10v28" stroke="#fff" strokeWidth="4" strokeLinecap="round"/><path d="M17 12h8.5a7 7 0 0 1 0 14H17" fill="none" stroke="#fff" strokeWidth="4" strokeLinecap="round"/><path d="M17 26h10a6 6 0 0 1 0 12H17" fill="none" stroke="#E9A87A" strokeWidth="4" strokeLinecap="round"/></svg></span><span>Beulah<small>Specialist Hospital</small></span></a>
+<nav className="links" aria-label="Main"><a href="/services/">Services</a><a href="/ivf-fertility/">IVF & Fertility</a><a href="/maternity/">Maternity</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+<div className="navActions"><a className="btn green" href="/book/">Book a visit</a><details className="mobileMenu"><summary aria-label="Menu"><span className="burger" aria-hidden="true"><i></i><i></i><i></i></span></summary><nav aria-label="Mobile"><a href="/services/">Services</a><a href="/ivf-fertility/">IVF & Fertility</a><a href="/maternity/">Maternity</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></details></div></div></header>
+<main id="main">{children}</main>
+<footer><div className="wrap"><div className="foot">
+<div><p style={{fontSize:24,fontWeight:700}}>Beulah Specialist Hospital</p><p style={{color:"#C7D6E4",marginTop:14}}>Exceptional whole person centered care.</p></div>
+<nav aria-label="Footer"><h2 className="foot-h">Care</h2><a href="/services/">All services</a><a href="/ivf-fertility/">IVF & Fertility</a><a href="/maternity/">Maternity</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/book/">Book a visit</a></nav>
+<div><h2 className="foot-h">Visit</h2><p style={{color:"#C7D6E4",marginTop:10}}>34 Douglas Road, by Chinda Road, off Ada-George Road, Rumuolumeni, Port Harcourt.</p><p>Open 24 hours</p></div>
+<div><h2 className="foot-h">Talk to us</h2><a href="tel:+2348120120629">0812 012 0629</a><a href={wa}>WhatsApp</a><a href="https://instagram.com/beulahshltd">Instagram @beulahshltd</a><a href="https://facebook.com/Beulahshltd">Facebook</a></div>
+</div><div className="giant" aria-hidden="true">Beulah</div><p className="legal-line">© 2026 Beulah Specialist Hospital Limited. In an emergency, please call <a href="tel:+2348120120629">0812 012 0629</a>.</p></div></footer>
+</body></html>}
